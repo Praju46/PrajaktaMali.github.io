@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prajakta Bhimrao Mali - Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin:0; padding:0; }
+body { font-family: 'Roboto', sans-serif; scroll-behavior: smooth; color:#333; line-height:1.6; background:#f5f5f5; }
+header { background:#1a73e8; color:white; text-align:center; padding:80px 20px; }
+header h1 { font-size:3em; margin-bottom:10px; }
+header p { font-size:1.2em; }
+nav { background:#333; position:sticky; top:0; z-index:1000; text-align:center; }
+nav a { color:white; padding:14px 20px; text-decoration:none; display:inline-block; transition:0.3s; }
+nav a:hover { background:#575757; }
+section { padding:60px 20px; max-width:1000px; margin:auto; background:white; margin-bottom:20px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1); opacity:0; transform:translateY(20px); transition:0.8s ease-in-out; }
+section.visible { opacity:1; transform:translateY(0); }
+section h2 { text-align:center; color:#1a73e8; margin-bottom:30px; font-size:2.2em; }
+.tab-container { display:flex; justify-content:center; margin-bottom:20px; flex-wrap:wrap; }
+.tab { padding:10px 20px; border:1px solid #1a73e8; border-bottom:none; cursor:pointer; margin:0 5px 5px 0; background:white; color:#1a73e8; border-radius:5px 5px 0 0; }
+.tab.active { background:#1a73e8; color:white; }
+.tab-content { border:1px solid #1a73e8; padding:20px; border-radius:0 5px 5px 5px; display:none; }
+.tab-content.active { display:block; }
+.projects { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
+.project { background:#fff; padding:20px; border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.1); transition: transform 0.3s; }
+.project:hover { transform:translateY(-5px); }
+.project img { width:100%; border-radius:5px; margin-bottom:15px; }
+.project h3 { margin-bottom:10px; color:#1a73e8; }
+.project p { font-size:0.95em; }
+a.button { display:inline-block; margin-top:10px; padding:8px 16px; background:#1a73e8; color:#fff; border-radius:5px; text-decoration:none; transition:0.3s; }
+a.button:hover { background:#155ab6; }
+.floating-buttons { position:fixed; top:50%; right:20px; display:flex; flex-direction:column; gap:10px; z-index:1000; }
+.float-btn { background:#1a73e8; color:white; padding:10px 14px; border-radius:50px; text-align:center; font-size:18px; text-decoration:none; transition:0.3s; }
+.float-btn:hover { background:#155ab6; }
+footer { background:#333; color:white; text-align:center; padding:20px; }
+@media(max-width:600px) { header h1{font-size:2em;} section h2{font-size:1.8em;} }
+</style>
+</head>
+<body>
+
+<header>
+<h1>Prajakta Bhimrao Mali</h1>
+<p>RS & GIS Analyst | Civil Engineer | Data Analyst | Pune, Maharashtra</p>
+</header>
+
+<div class="floating-buttons">
+<a href="Prajakta_Mali_CV.pdf" class="float-btn" download title="Download CV">📄 CV</a>
+<a href="https://github.com/Praju46" class="float-btn" target="_blank" title="GitHub">🐙 GitHub</a>
+<a href="https://www.linkedin.com/in/yourprofile" class="float-btn" target="_blank" title="LinkedIn">🔗 LinkedIn</a>
+<a href="mailto:prajaktamali46@gmail.com" class="float-btn" title="Email">✉️ Email</a>
+</div>
+
+<nav>
+<a href="#about">About Me</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<h2>About Me</h2>
+<p>Remote Sensing and GIS Analyst with a Master's in Remote Sensing and GIS specializing in Urban and Regional Studies. Skilled in leveraging geospatial tools, data analysis, and hydrological modeling to provide innovative solutions for sustainable development and resource management. Passionate about applying data-driven insights to urban planning, climate change, and water resource management.</p>
+</section>
+
+<section id="portfolio">
+<h2>Portfolio</h2>
+<div class="tab-container">
+<div class="tab active" data-tab="cv">CV</div>
+<div class="tab" data-tab="projects">Projects</div>
+<div class="tab" data-tab="publications">Publications</div>
+</div>
+
+<div class="tab-content active" id="cv">
+<h3>Education</h3>
+<ul>
+<li>M.Tech Remote Sensing & GIS, IIRS/ISRO (CGPA: 8.24)</li>
+<li>B.Tech Civil Engineering, DACOE, Shivaji University (CGPA: 8.79)</li>
+<li>Diploma Civil Engineering, Govt Residential Women’s Polytechnic, Tasgaon (80.79%)</li>
+<li>Secondary School, Azad Vidyalaya, Kasegaon (95.20%)</li>
+</ul>
+
+<h3>Domain Expertise</h3>
+<ul>
+<li>Geospatial Analysis: Flood Monitoring, Urban Growth Modelling, LULC Prediction, Site Suitability Analysis, Drought Assessment</li>
+<li>Hydrological Modelling: Urban Hydrology, Flood Plain Mapping, Landslide Susceptibility</li>
+<li>Remote Sensing: ML, Spectral Unmixing, OBIA, Sub-Pixel Analysis</li>
+<li>Climate & Environmental Studies: Urban Heat Island, LST Analysis, Climate Impact Analysis, Bias Correction</li>
+</ul>
+
+<h3>Technical Skills</h3>
+<ul>
+<li>ArcGIS, ERDAS, QGIS, eCognition, TerrSet, GEE, Blender, Pix4D, AGISOFT, Web-GIS</li>
+<li>Python, R, MATLAB, Java</li>
+<li>HEC-HMS, Arc-SWAT, R-SWAT, CMhyd</li>
+<li>AUTO-CAD, ENVI, SNAP, MS Office</li>
+</ul>
+
+<h3>Professional Experience</h3>
+<ul>
+<li><b>Young Professional – WebGIS</b>, MITRA, Govt. of Maharashtra | Jul 2025 – Present</li>
+<li><b>Junior Research Fellow</b>, IISc | Jul 2024 – Jun 2025</li>
+<li>Data Analyst Intern, InnoBytes</li>
+</ul>
+</div>
+
+<div class="tab-content" id="projects">
+<div class="projects">
+<div class="project">
+<img src="images/flood_mumbai.png" alt="Urban Flood Mumbai">
+<h3>Urban Flood Inundation Mapping - Mumbai</h3>
+<p>Multi-polarized SAR data used for urban flood mapping and risk assessment.</p>
+<a href="https://github.com/Praju46/urban-flood-mumbai" class="button">View Project</a>
+</div>
+
+<div class="project">
+<img src="images/river_cauvery.png" alt="Cauvery River Basin">
+<h3>Cauvery River Basin Management</h3>
+<p>Integrated river basin analysis, floodplain delineation, and soil erosion estimation using RUSLE.</p>
+<a href="https://github.com/Praju46/cauvery-river-basin" class="button">View Project</a>
+</div>
+
+<div class="project">
+<img src="images/urban_water_balance.png" alt="Urban Water Balance">
+<h3>Urban Water Balance Modeling</h3>
+<p>High-resolution VIS fraction mapping and hydrological modeling for urban water balance.</p>
+<a href="https://github.com/Praju46/urban-water-balance" class="button">View Project</a>
+</div>
+</div>
+</div>
+
+<div class="tab-content" id="publications">
+<ul>
+<li>Mali, P. (Under Review). Exploring Urban Water Balance Dynamics. Submitted to Urban Science (MDPI).</li>
+<li>Mali, P. (Under Review). Assessment of LULC Change of Visakhapatnam using CA-ANN. Book chapter, Taylor & Francis.</li>
+<li>Mali, P. (In Preparation). Urban Flood Inundation Mapping in Mumbai City using Sentinel-1 SAR Data.</li>
+<li>GEE App: CMIP6 Data Explorer. <a href="https://github.com/Praju46/cmip6-app" target="_blank">GitHub Repo</a></li>
+</ul>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: <a href="mailto:prajaktamali46@gmail.com">prajaktamali46@gmail.com</a></p>
+<p>Phone: +91 7559455899</p>
+<p>LinkedIn: <a href="https://www.linkedin.com/in/yourprofile" target="_blank">linkedin.com/in/yourprofile</a></p>
+<p>GitHub: <a href="https://github.com/Praju46" target="_blank">github.com/Praju46</a></p>
+</section>
+
+<footer>
+<p>&copy; 2025 Prajakta Bhimrao Mali. All rights reserved.</p>
+</footer>
+
+<script>
+// Section fade-in
+const sections = document.querySelectorAll('section');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => { if(entry.isIntersecting) entry.target.classList.add('visible'); });
+},{threshold:0.1});
+sections.forEach(section => observer.observe(section));
+
+// Tabs
+const tabs = document.querySelectorAll('.tab');
+const tabContents = document.querySelectorAll('.tab-content');
+tabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    tabs.forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    tabContents.forEach(tc => tc.classList.remove('active'));
+    document.getElementById(tab.dataset.tab).classList.add('active');
+  });
+});
+</script>
+
+</body>
+</html>
